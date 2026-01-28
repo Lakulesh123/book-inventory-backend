@@ -1,0 +1,14 @@
+{
+    "books": [
+        {
+            "id": 1,
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "publisher": "Penguin",
+            "publishedDate": "2018-10-16",
+            "email": "info@penguin.com",
+            "age": 18,
+            "overview": "A book about building good habits."
+        }
+    ]
+}
